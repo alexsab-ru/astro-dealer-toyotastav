@@ -97,12 +97,6 @@
   },
   {
     "brand": "Toyota",
-    "model": "Land Cruiser Prado",
-    "price": 7750000,
-    "benefit": 0
-  },
-  {
-    "brand": "Toyota",
     "model": "RAV4",
     "price": 2100000,
     "benefit": 150000
