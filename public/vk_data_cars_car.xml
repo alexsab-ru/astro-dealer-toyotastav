@@ -2,14 +2,35 @@
 <data>
   <cars>
     <car>
+      <unique_id>JTEAACAJ8RK000610</unique_id>
+      <url>https://cars.toyotastav.ru/cars/toyota-land-cruiser-prado-250-24-at-279-hp-prestige-ice-cap-2024/</url>
+      <mark_id>Toyota</mark_id>
+      <folder_id>Land Cruiser Prado, 250</folder_id>
+      <year>2024</year>
+      <vin>JTEAACAJ8RK000610</vin>
+      <price>10500000</price>
+      <sale_price>9900000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>600000</max_benefit>
+      <color>белый</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Toyota Land Cruiser Prado, 250, Престиж, 2.4 AT (279 л.с.), 2024 г., белый</description>
+      <images>
+        <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTEAACAJ8RK000610/0/full.webp?v=80167ecf2304</image>
+        <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTEAACAJ8RK000610/1/full.webp?v=456b28a677d3</image>
+      </images>
+    </car>
+    <car>
       <unique_id>JTJCHBJA302019166</unique_id>
       <url>https://cars.toyotastav.ru/cars/lexus-rx-v-rx-350-24-4wd-at-249-hp-executive-plus-caviar-2025/</url>
       <mark_id>Lexus</mark_id>
       <folder_id>RX, V</folder_id>
       <year>2025</year>
       <vin>JTJCHBJA302019166</vin>
-      <price>12250000</price>
-      <sale_price>11750000</sale_price>
+      <price>11750000</price>
+      <sale_price>11250000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>500000</max_benefit>
@@ -48,8 +69,8 @@
       <folder_id>RX, V</folder_id>
       <year>2026</year>
       <vin>JTJCPMJA4T2028901</vin>
-      <price>8400000</price>
-      <sale_price>8200000</sale_price>
+      <price>8300000</price>
+      <sale_price>8100000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>200000</max_benefit>
@@ -115,11 +136,11 @@
       <folder_id>Galaxy M7, I</folder_id>
       <year>2026</year>
       <vin>LB3781NZ3TB099240</vin>
-      <price>3850000</price>
+      <price>3800000</price>
       <sale_price>3700000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
-      <max_benefit>150000</max_benefit>
+      <max_benefit>100000</max_benefit>
       <color>серебряный</color>
       <availability>В наличии</availability>
       <body_type>Внедорожник</body_type>

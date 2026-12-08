@@ -24,15 +24,21 @@
     "benefit": 150000
   },
   {
+    "brand": "Gac",
+    "model": "S7",
+    "price": 5150000,
+    "benefit": 200000
+  },
+  {
     "brand": "Geely",
     "model": "Galaxy M7",
     "price": 3700000,
-    "benefit": 150000
+    "benefit": 100000
   },
   {
     "brand": "Geely",
     "model": "Monjaro",
-    "price": 4100000,
+    "price": 4050000,
     "benefit": 150000
   },
   {
@@ -50,20 +56,20 @@
   {
     "brand": "Hyundai",
     "model": "Тюсан (Tucson)",
-    "price": 3970000,
-    "benefit": 150000
+    "price": 4100000,
+    "benefit": 100000
   },
   {
     "brand": "Kia",
-    "model": "K3",
-    "price": 2750000,
+    "model": "Seltos",
+    "price": 2950000,
     "benefit": 100000
   },
   {
     "brand": "Kia",
     "model": "Sportage",
-    "price": 3940000,
-    "benefit": 150000
+    "price": 4100000,
+    "benefit": 100000
   },
   {
     "brand": "Lada (Ваз)",
@@ -80,8 +86,20 @@
   {
     "brand": "Lexus",
     "model": "RX 350",
-    "price": 8200000,
+    "price": 8100000,
     "benefit": 500000
+  },
+  {
+    "brand": "Mazda",
+    "model": "CX-5",
+    "price": 3650000,
+    "benefit": 140000
+  },
+  {
+    "brand": "Mercedes-Benz",
+    "model": "ГЛЕ-класс (GLE-класс)",
+    "price": 9300000,
+    "benefit": 0
   },
   {
     "brand": "Toyota",
@@ -92,8 +110,14 @@
   {
     "brand": "Toyota",
     "model": "Highlander",
-    "price": 5590000,
+    "price": 5690000,
     "benefit": 200000
+  },
+  {
+    "brand": "Toyota",
+    "model": "Land Cruiser Prado",
+    "price": 9900000,
+    "benefit": 600000
   },
   {
     "brand": "Toyota",
@@ -104,14 +128,14 @@
   {
     "brand": "Trumpchi",
     "model": "S7",
-    "price": 5350000,
-    "benefit": 150000
+    "price": 5300000,
+    "benefit": 200000
   },
   {
     "brand": "Trumpchi",
     "model": "S9",
-    "price": 5350000,
-    "benefit": 150000
+    "price": 5400000,
+    "benefit": 200000
   },
   {
     "brand": "Volkswagen",
