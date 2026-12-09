@@ -668,7 +668,7 @@ B НAЛИЧИИ С ПОЛНЫM ПАKETOM ДОКУМEHТОВ !!!
 			<max_discount>200000</max_discount>
 			<currency>RUR</currency>
 			<vin>JTJPA7CX7T4006904</vin>
-			<description>Обновленный Leхus LX500d 2026 года выпуска  в дилерском центре Лексус - Самара. Станьте обладателем флагманской модели Lexus прямо сейчас.
+			<description>Новый Leхus LX500d  в наличии в дилерском центре Лексус - Самара. Станьте обладателем флагманской модели Lexus прямо сейчас.
 
 Указанная в объявлении цена не содержит в себе НДС.
 
@@ -751,11 +751,11 @@ B НAЛИЧИИ С ПОЛНЫM ПАKETOM ДОКУМEHТОВ !!!
 			<custom>растаможен</custom>
 			<owners_number>Не было владельцев</owners_number>
 			<year>2026</year>
-			<price>7940000</price>
+			<price>7840000</price>
 			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
-			<tradein_discount>100000</tradein_discount>
-			<max_discount>200000</max_discount>
+			<tradein_discount>0</tradein_discount>
+			<max_discount>100000</max_discount>
 			<currency>RUR</currency>
 			<vin>JTJCPMJA4T2024380</vin>
 			<description>Обновленный Leхus RX300 2026 года, в дилерском центре Лексус - Самара. Станьте первым обладателем автомобиля Lexus уже сегодня!
@@ -832,11 +832,11 @@ B НAЛИЧИИ С ПОЛНЫM ПАKETOM ДОКУМEHТОВ !!!
 			<custom>растаможен</custom>
 			<owners_number>Не было владельцев</owners_number>
 			<year>2026</year>
-			<price>7940000</price>
+			<price>7840000</price>
 			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
-			<tradein_discount>100000</tradein_discount>
-			<max_discount>200000</max_discount>
+			<tradein_discount>0</tradein_discount>
+			<max_discount>100000</max_discount>
 			<currency>RUR</currency>
 			<vin>JTJCPMJAXT2031768</vin>
 			<description>Обновленный Leхus RX300 2026 года, в дилерском центре Лексус - Самара. Станьте первым обладателем автомобиля Lexus уже сегодня!
@@ -912,11 +912,11 @@ B НAЛИЧИИ С ПОЛНЫM ПАKETOM ДОКУМEHТОВ !!!
 			<custom>растаможен</custom>
 			<owners_number>Не было владельцев</owners_number>
 			<year>2026</year>
-			<price>7940000</price>
+			<price>7840000</price>
 			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
-			<tradein_discount>100000</tradein_discount>
-			<max_discount>200000</max_discount>
+			<tradein_discount>0</tradein_discount>
+			<max_discount>100000</max_discount>
 			<currency>RUR</currency>
 			<vin>JTJCPMJA5T2026400</vin>
 			<description>Обновленный Leхus RX300 2026 года, в дилерском центре Лексус - Самара. Станьте первым обладателем автомобиля Lexus уже сегодня!
@@ -1321,6 +1321,54 @@ OФИЦИАЛЬHЫЙ ДИЛEP ужe ВСЁ СДЕЛАЛ ДЛЯ ВАС:
 		<url>https://cars.toyotastav.ru/cars/toyota-highlander-iv-xu70-20-at-248-hp-4wd-luxury-wind-chill-pearl-2026/</url></car>
 		<car>
 			<mark_id>Toyota</mark_id>
+			<folder_id>Highlander, IV (XU70)</folder_id>
+			<modification_id>2.0 AT (248 л.с.) 4WD</modification_id>
+			<body_type>Внедорожник</body_type>
+			<complectation_name>Luxury</complectation_name>
+			<wheel>левый</wheel>
+			<color>Белый</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<owners_number>Не было владельцев</owners_number>
+			<year>2026</year>
+			<price>5680000</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>100000</tradein_discount>
+			<max_discount>200000</max_discount>
+			<currency>RUR</currency>
+			<vin>LVGEU76A2TG065119</vin>
+			<description/>
+			<images/>
+			<video/>
+		<url>https://cars.toyotastav.ru/cars/toyota-highlander-iv-xu70-20-at-248-hp-4wd-luxury-wind-chill-pearl-2026/</url></car>
+		<car>
+			<mark_id>Toyota</mark_id>
+			<folder_id>Highlander, IV (XU70)</folder_id>
+			<modification_id>2.0 AT (248 л.с.) 4WD</modification_id>
+			<body_type>Внедорожник</body_type>
+			<complectation_name>Luxury</complectation_name>
+			<wheel>левый</wheel>
+			<color>Черный</color>
+			<metallic>да</metallic>
+			<availability>в наличии</availability>
+			<custom>растаможен</custom>
+			<owners_number>Не было владельцев</owners_number>
+			<year>2026</year>
+			<price>5680000</price>
+			<credit_discount>100000</credit_discount>
+			<insurance_discount>0</insurance_discount>
+			<tradein_discount>100000</tradein_discount>
+			<max_discount>200000</max_discount>
+			<currency>RUR</currency>
+			<vin>LVGEU76A8TG062631</vin>
+			<description/>
+			<images/>
+			<video/>
+		<url>https://cars.toyotastav.ru/cars/toyota-highlander-iv-xu70-20-at-248-hp-4wd-luxury-midnight-black-metallic-2026/</url></car>
+		<car>
+			<mark_id>Toyota</mark_id>
 			<folder_id>Land Cruiser Prado, 250 Series</folder_id>
 			<modification_id>2.8d AT (204 л.с.) 4WD</modification_id>
 			<body_type>Внедорожник</body_type>
@@ -1333,10 +1381,10 @@ OФИЦИАЛЬHЫЙ ДИЛEP ужe ВСЁ СДЕЛАЛ ДЛЯ ВАС:
 			<owners_number>Не было владельцев</owners_number>
 			<year>2026</year>
 			<price>11520000</price>
-			<credit_discount>150000</credit_discount>
+			<credit_discount>0</credit_discount>
 			<insurance_discount>0</insurance_discount>
-			<tradein_discount>150000</tradein_discount>
-			<max_discount>300000</max_discount>
+			<tradein_discount>0</tradein_discount>
+			<max_discount>0</max_discount>
 			<currency>RUR</currency>
 			<vin>JTEARCAJ1TK052485</vin>
 			<description>Автомобили Toyota от официального дилера в Саратове - это гарантия лучшей цены, качества и надежности!
@@ -1405,10 +1453,10 @@ OФИЦИАЛЬHЫЙ ДИЛEP ужe ВСЁ СДЕЛАЛ ДЛЯ ВАС:
 			<owners_number>Не было владельцев</owners_number>
 			<year>2026</year>
 			<price>11590000</price>
-			<credit_discount>150000</credit_discount>
+			<credit_discount>0</credit_discount>
 			<insurance_discount>0</insurance_discount>
-			<tradein_discount>150000</tradein_discount>
-			<max_discount>300000</max_discount>
+			<tradein_discount>0</tradein_discount>
+			<max_discount>0</max_discount>
 			<currency>RUR</currency>
 			<vin>JTEARCAJ4TK056675</vin>
 			<description>Автомобили Toyota от официального дилера в Саратове - это гарантия лучшей цены, качества и надежности!
@@ -1546,11 +1594,11 @@ PECТАЙЛИНГ 2026 ГOД BЫПУCКА
 			<custom>растаможен</custom>
 			<owners_number>Не было владельцев</owners_number>
 			<year>2026</year>
-			<price>4380000</price>
-			<credit_discount>100000</credit_discount>
+			<price>4530000</price>
+			<credit_discount>0</credit_discount>
 			<insurance_discount>0</insurance_discount>
-			<tradein_discount>100000</tradein_discount>
-			<max_discount>200000</max_discount>
+			<tradein_discount>0</tradein_discount>
+			<max_discount>0</max_discount>
 			<currency>RUR</currency>
 			<vin>LFMJBFBF0T3011986</vin>
 			<description>Абсолютно новый кузов Toyota RAV4 6-е поколение — кроссовер, который сочетает в себе надежность, мощь и стиль.
@@ -1574,7 +1622,7 @@ OФИЦИАЛЬHЫЙ ДИЛEP ужe ВСЁ СДЕЛАЛ ДЛЯ ВАС:
 ✅ Выгода при сдаче Вашего автомобиля в трейд-ин до 50 000 рублей*
 ✅ Выгодный обмен Вашего автомобиля на новый
 ✅ Индивидуальные предложения для каждого клиента
-✅ Гарантия до 3 лет или 100 000 км
+✅ Гарантия до 2 лет или 50 000 км
 
 ЗВОНИТЕ УЖЕ СЕЙЧАС !
 
@@ -1620,10 +1668,10 @@ OФИЦИАЛЬHЫЙ ДИЛEP ужe ВСЁ СДЕЛАЛ ДЛЯ ВАС:
 			<owners_number>Не было владельцев</owners_number>
 			<year>2026</year>
 			<price>4380000</price>
-			<credit_discount>100000</credit_discount>
+			<credit_discount>0</credit_discount>
 			<insurance_discount>0</insurance_discount>
-			<tradein_discount>100000</tradein_discount>
-			<max_discount>200000</max_discount>
+			<tradein_discount>0</tradein_discount>
+			<max_discount>0</max_discount>
 			<currency>RUR</currency>
 			<vin>LFMJBFBF2T3010175</vin>
 			<description>Абсолютно новый кузов Toyota RAV4 6-е поколение — кроссовер, который сочетает в себе надежность, мощь и стиль.
@@ -1647,7 +1695,7 @@ OФИЦИАЛЬHЫЙ ДИЛEP ужe ВСЁ СДЕЛАЛ ДЛЯ ВАС:
 ✅ Выгода при сдаче Вашего автомобиля в трейд-ин до 50 000 рублей*
 ✅ Выгодный обмен Вашего автомобиля на новый
 ✅ Индивидуальные предложения для каждого клиента
-✅ Гарантия до 3 лет или 100 000 км
+✅ Гарантия до 2 лет или 50 000 км
 
 ЗВОНИТЕ УЖЕ СЕЙЧАС !
 
@@ -1696,10 +1744,10 @@ OФИЦИАЛЬHЫЙ ДИЛEP ужe ВСЁ СДЕЛАЛ ДЛЯ ВАС:
 			<owners_number>Не было владельцев</owners_number>
 			<year>2026</year>
 			<price>4530000</price>
-			<credit_discount>100000</credit_discount>
+			<credit_discount>0</credit_discount>
 			<insurance_discount>0</insurance_discount>
-			<tradein_discount>100000</tradein_discount>
-			<max_discount>200000</max_discount>
+			<tradein_discount>0</tradein_discount>
+			<max_discount>0</max_discount>
 			<currency>RUR</currency>
 			<vin>LFMJBFBF8T3017146</vin>
 			<description/>
@@ -1720,10 +1768,10 @@ OФИЦИАЛЬHЫЙ ДИЛEP ужe ВСЁ СДЕЛАЛ ДЛЯ ВАС:
 			<owners_number>Не было владельцев</owners_number>
 			<year>2026</year>
 			<price>4530000</price>
-			<credit_discount>100000</credit_discount>
+			<credit_discount>0</credit_discount>
 			<insurance_discount>0</insurance_discount>
-			<tradein_discount>100000</tradein_discount>
-			<max_discount>200000</max_discount>
+			<tradein_discount>0</tradein_discount>
+			<max_discount>0</max_discount>
 			<currency>RUR</currency>
 			<vin>LFMJBFBFXT3017004</vin>
 			<description/>
@@ -1744,10 +1792,10 @@ OФИЦИАЛЬHЫЙ ДИЛEP ужe ВСЁ СДЕЛАЛ ДЛЯ ВАС:
 			<owners_number>Не было владельцев</owners_number>
 			<year>2026</year>
 			<price>4530000</price>
-			<credit_discount>100000</credit_discount>
+			<credit_discount>0</credit_discount>
 			<insurance_discount>0</insurance_discount>
-			<tradein_discount>100000</tradein_discount>
-			<max_discount>200000</max_discount>
+			<tradein_discount>0</tradein_discount>
+			<max_discount>0</max_discount>
 			<currency>RUR</currency>
 			<vin>LFMJBFBF4T3018682</vin>
 			<description/>
