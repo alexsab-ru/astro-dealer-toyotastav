@@ -38,8 +38,8 @@
   {
     "brand": "Geely",
     "model": "Monjaro",
-    "price": 4050000,
-    "benefit": 150000
+    "price": 2900000,
+    "benefit": 200000
   },
   {
     "brand": "Geely",
@@ -72,6 +72,12 @@
     "benefit": 0
   },
   {
+    "brand": "Lada (Ваз)",
+    "model": "Ларгус (Largus)",
+    "price": 770000,
+    "benefit": 0
+  },
+  {
     "brand": "Lexus",
     "model": "ES",
     "price": 4990000,
@@ -80,7 +86,7 @@
   {
     "brand": "Lexus",
     "model": "RX 350",
-    "price": 8100000,
+    "price": 7900000,
     "benefit": 500000
   },
   {
@@ -98,8 +104,14 @@
   {
     "brand": "Toyota",
     "model": "Camry",
-    "price": 3225000,
+    "price": 2452000,
     "benefit": 200000
+  },
+  {
+    "brand": "Toyota",
+    "model": "Corolla",
+    "price": 600000,
+    "benefit": 0
   },
   {
     "brand": "Toyota",

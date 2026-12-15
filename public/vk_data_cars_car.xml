@@ -43,7 +43,6 @@
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCHBJA302019166/0/full.webp?v=59349f2f5206</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCHBJA302019166/1/full.webp?v=b166d6ce631d</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCHBJA302019166/2/full.webp?v=55398e2ca306</image>
-        <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCHBJA302019166/3/full.webp?v=51fa7fe54556</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCHBJA302019166/4/full.webp?v=7172cd429671</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCHBJA302019166/5/full.webp?v=eb090a232b1a</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCHBJA302019166/6/full.webp?v=47a7e08e2d4d</image>
@@ -70,8 +69,8 @@
       <folder_id>RX, V</folder_id>
       <year>2026</year>
       <vin>JTJCPMJA4T2028901</vin>
-      <price>8300000</price>
-      <sale_price>8100000</sale_price>
+      <price>8100000</price>
+      <sale_price>7900000</sale_price>
       <currency>RUR</currency>
       <owners_number>Не было владельцев</owners_number>
       <max_benefit>200000</max_benefit>
@@ -81,7 +80,6 @@
       <description>Автомобиль Lexus RX, V, Enjoy, RX 300 2.0 4WD AT (247 л.с.), 2026 г., черный</description>
       <images>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCPMJA4T2028901/0/full.webp?v=03f57ec523a7</image>
-        <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCPMJA4T2028901/1/full.webp?v=fb11fc7b2d6b</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCPMJA4T2028901/2/full.webp?v=4401304ed61b</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCPMJA4T2028901/3/full.webp?v=4b8e6ed2e741</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCPMJA4T2028901/4/full.webp?v=3feea5327931</image>
