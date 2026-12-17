@@ -49,6 +49,12 @@
   },
   {
     "brand": "Hyundai",
+    "model": "Санта Фе (Santa Fe)",
+    "price": 1000000,
+    "benefit": 0
+  },
+  {
+    "brand": "Hyundai",
     "model": "Тюсан (Tucson)",
     "price": 4100000,
     "benefit": 100000
