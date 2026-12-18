@@ -22,6 +22,7 @@
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTEAACAJ8RK000610/1/full.webp?v=456b28a677d3</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTEAACAJ8RK000610/2/full.webp?v=9db7503e1081</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTEAACAJ8RK000610/3/full.webp?v=e4b2e7528f70</image>
+        <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTEAACAJ8RK000610/4/full.webp?v=c25f3e65417b</image>
       </images>
     </car>
     <car>
@@ -44,6 +45,7 @@
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCHBJA302019166/0/full.webp?v=59349f2f5206</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCHBJA302019166/1/full.webp?v=b166d6ce631d</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCHBJA302019166/2/full.webp?v=55398e2ca306</image>
+        <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCHBJA302019166/3/full.webp?v=4b8257089b03</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCHBJA302019166/4/full.webp?v=7172cd429671</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCHBJA302019166/5/full.webp?v=eb090a232b1a</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCHBJA302019166/6/full.webp?v=47a7e08e2d4d</image>
@@ -81,12 +83,33 @@
       <description>Автомобиль Lexus RX, V, Enjoy, RX 300 2.0 4WD AT (247 л.с.), 2026 г., черный</description>
       <images>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCPMJA4T2028901/0/full.webp?v=03f57ec523a7</image>
+        <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCPMJA4T2028901/1/full.webp?v=ac2626e72fa1</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCPMJA4T2028901/2/full.webp?v=4401304ed61b</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCPMJA4T2028901/3/full.webp?v=4b8e6ed2e741</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCPMJA4T2028901/4/full.webp?v=3feea5327931</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCPMJA4T2028901/5/full.webp?v=0bc9b25f0c57</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCPMJA4T2028901/6/full.webp?v=35b7e3584f2d</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCPMJA4T2028901/7/full.webp?v=814cee7c4327</image>
+      </images>
+    </car>
+    <car>
+      <unique_id>JTJCPMJA6T2024185</unique_id>
+      <url>https://cars.toyotastav.ru/cars/lexus-rx-v-rx-300-20-4wd-at-247-hp-enjoy-silver-2026/</url>
+      <mark_id>Lexus</mark_id>
+      <folder_id>RX, V</folder_id>
+      <year>2026</year>
+      <vin>JTJCPMJA6T2024185</vin>
+      <price>8100000</price>
+      <sale_price>7900000</sale_price>
+      <currency>RUR</currency>
+      <owners_number>Не было владельцев</owners_number>
+      <max_benefit>200000</max_benefit>
+      <color>серебряный</color>
+      <availability>В наличии</availability>
+      <body_type>Внедорожник</body_type>
+      <description>Автомобиль Lexus RX, V, Enjoy, RX 300 2.0 4WD AT (247 л.с.), 2026 г., серебряный</description>
+      <images>
+        <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCPMJA6T2024185/0/full.webp?v=4832a9e97eb8</image>
       </images>
     </car>
     <car>
@@ -108,6 +131,7 @@
       <images>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/LB37622Z1SX647673/0/full.webp?v=098ee3d4ef0a</image>
         <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/LB37622Z1SX647673/1/full.webp?v=d7babc6f4cdb</image>
+        <image>https://img.upspace.ru/cars/cars.toyotastav.ru/new/LB37622Z1SX647673/2/full.webp?v=de13769d6f39</image>
       </images>
     </car>
     <car>

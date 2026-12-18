@@ -74,6 +74,30 @@
     <vehicle_type>car_truck</vehicle_type>
   </item>
   <item>
+    <id>JTJCPMJA6T2024185</id>
+    <link>https://cars.toyotastav.ru/cars/lexus-rx-v-rx-300-20-4wd-at-247-hp-enjoy-silver-2026/</link>
+    <brand>Lexus</brand>
+    <model>RX, V</model>
+    <year>2026</year>
+    <title>Lexus RX, V Enjoy 2026</title>
+    <image_link>https://img.upspace.ru/cars/cars.toyotastav.ru/new/JTJCPMJA6T2024185/0/full.webp?v=4832a9e97eb8</image_link>
+    <price>8100000 RUB</price>
+    <sale_price>7900000 RUB</sale_price>
+    <min_price>7900000 RUB</min_price>
+    <max_price>8100000 RUB</max_price>
+    <state_of_vehicle>new</state_of_vehicle>
+    <description>Автомобиль Lexus RX, V, Enjoy, RX 300 2.0 4WD AT (247 л.с.), 2026 г.</description>
+    <exterior_color>Серебряный</exterior_color>
+    <mileage>
+      <value>0</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>suv</body_style>
+    <vin>JTJCPMJA6T2024185</vin>
+    <availability>в наличии</availability>
+    <vehicle_type>car_truck</vehicle_type>
+  </item>
+  <item>
     <id>LB37622Z1SX647673</id>
     <link>https://cars.toyotastav.ru/cars/geely-coolray-i-15-dct-174-hp-base-grey-2025/</link>
     <brand>Geely</brand>
