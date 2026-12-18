@@ -115,12 +115,6 @@
   },
   {
     "brand": "Toyota",
-    "model": "Corolla",
-    "price": 600000,
-    "benefit": 0
-  },
-  {
-    "brand": "Toyota",
     "model": "Highlander",
     "price": 5690000,
     "benefit": 200000
