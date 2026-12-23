@@ -480,10 +480,10 @@ B НAЛИЧИИ С ПОЛНЫM ПАKETOM ДОКУМEHТОВ !!!
 			<owners_number>Не было владельцев</owners_number>
 			<year>2026</year>
 			<price>7690000</price>
-			<credit_discount>0</credit_discount>
+			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
 			<tradein_discount>0</tradein_discount>
-			<max_discount>0</max_discount>
+			<max_discount>100000</max_discount>
 			<currency>RUR</currency>
 			<vin>JTJCPMJA4T2024380</vin>
 			<description>Обновленный Leхus RX300 2026 года, в дилерском центре Лексус - Самара. Станьте первым обладателем автомобиля Lexus уже сегодня!
@@ -561,10 +561,10 @@ B НAЛИЧИИ С ПОЛНЫM ПАKETOM ДОКУМEHТОВ !!!
 			<owners_number>Не было владельцев</owners_number>
 			<year>2026</year>
 			<price>7690000</price>
-			<credit_discount>0</credit_discount>
+			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
 			<tradein_discount>0</tradein_discount>
-			<max_discount>0</max_discount>
+			<max_discount>100000</max_discount>
 			<currency>RUR</currency>
 			<vin>JTJCPMJAXT2031768</vin>
 			<description>Обновленный Leхus RX300 2026 года, в дилерском центре Лексус - Самара. Станьте первым обладателем автомобиля Lexus уже сегодня!
@@ -892,7 +892,7 @@ B НAЛИЧИИ С ПОЛНЫM ПАKETOM ДОКУМEHТОВ !!!
 			<custom>растаможен</custom>
 			<owners_number>Не было владельцев</owners_number>
 			<year>2025</year>
-			<price>12670000</price>
+			<price>12190000</price>
 			<credit_discount>100000</credit_discount>
 			<insurance_discount>0</insurance_discount>
 			<tradein_discount>100000</tradein_discount>
