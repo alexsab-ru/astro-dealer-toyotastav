@@ -6,24 +6,6 @@
     "benefit": 100000
   },
   {
-    "brand": "Ford",
-    "model": "Фиеста (Fiesta)",
-    "price": 436000,
-    "benefit": 0
-  },
-  {
-    "brand": "Ford",
-    "model": "Фокус (Focus)",
-    "price": 1130000,
-    "benefit": 0
-  },
-  {
-    "brand": "Gac",
-    "model": "Empow",
-    "price": 2450000,
-    "benefit": 150000
-  },
-  {
     "brand": "Gac",
     "model": "S7",
     "price": 5150000,
@@ -38,20 +20,14 @@
   {
     "brand": "Geely",
     "model": "Monjaro",
-    "price": 2900000,
-    "benefit": 200000
+    "price": 4050000,
+    "benefit": 150000
   },
   {
     "brand": "Geely",
     "model": "НОВЫЙ COOLRAY",
     "price": 2300000,
     "benefit": 150000
-  },
-  {
-    "brand": "Hyundai",
-    "model": "Санта Фе (Santa Fe)",
-    "price": 1000000,
-    "benefit": 0
   },
   {
     "brand": "Hyundai",
@@ -70,24 +46,6 @@
     "model": "Sportage",
     "price": 4100000,
     "benefit": 100000
-  },
-  {
-    "brand": "Lada (Ваз)",
-    "model": "Веста (Vesta)",
-    "price": 1086000,
-    "benefit": 0
-  },
-  {
-    "brand": "Lada (Ваз)",
-    "model": "Ларгус (Largus)",
-    "price": 770000,
-    "benefit": 0
-  },
-  {
-    "brand": "Lexus",
-    "model": "ES",
-    "price": 4990000,
-    "benefit": 0
   },
   {
     "brand": "Lexus",
@@ -110,7 +68,7 @@
   {
     "brand": "Toyota",
     "model": "Camry",
-    "price": 2390000,
+    "price": 4390000,
     "benefit": 200000
   },
   {
@@ -128,7 +86,7 @@
   {
     "brand": "Toyota",
     "model": "RAV4",
-    "price": 1990000,
+    "price": 4550000,
     "benefit": 150000
   },
   {
