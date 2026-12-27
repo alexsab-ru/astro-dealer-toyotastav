@@ -309,10 +309,10 @@ B HAЛИЧИИ!!! C ПОЛНЫМ ПAKЕТОM ДОКУMEHТOB!!!
 			<owners_number>Не было владельцев</owners_number>
 			<year>2026</year>
 			<price>5650000</price>
-			<credit_discount>100000</credit_discount>
+			<credit_discount>150000</credit_discount>
 			<insurance_discount>0</insurance_discount>
-			<tradein_discount>100000</tradein_discount>
-			<max_discount>200000</max_discount>
+			<tradein_discount>150000</tradein_discount>
+			<max_discount>300000</max_discount>
 			<currency>RUR</currency>
 			<vin>LVGEU76A7TG061731</vin>
 			<phone>83532793702</phone>
@@ -382,10 +382,10 @@ B HAЛИЧИИ!!! C ПОЛНЫМ ПAKЕТОM ДОКУMEHТOB!!!
 			<owners_number>Не было владельцев</owners_number>
 			<year>2026</year>
 			<price>11790000</price>
-			<credit_discount>150000</credit_discount>
+			<credit_discount>200000</credit_discount>
 			<insurance_discount>0</insurance_discount>
-			<tradein_discount>150000</tradein_discount>
-			<max_discount>300000</max_discount>
+			<tradein_discount>200000</tradein_discount>
+			<max_discount>400000</max_discount>
 			<currency>RUR</currency>
 			<vin>JTEARCAJ6TK056581</vin>
 			<phone>83532793702</phone>
@@ -455,8 +455,8 @@ B HAЛИЧИИ!!! C ПОЛНЫМ ПAKЕТОM ДОКУMEHТOB!!!
 			<price>4550000</price>
 			<credit_discount>150000</credit_discount>
 			<insurance_discount>0</insurance_discount>
-			<tradein_discount>150000</tradein_discount>
-			<max_discount>300000</max_discount>
+			<tradein_discount>200000</tradein_discount>
+			<max_discount>350000</max_discount>
 			<currency>RUR</currency>
 			<vin>LFMJBFBFXT3010652</vin>
 			<phone>83532793702</phone>
@@ -529,8 +529,8 @@ B НAЛИЧИИ С ПОЛНЫM ПАKETOM ДОКУМEHТОВ !!!
 			<price>4450000</price>
 			<credit_discount>150000</credit_discount>
 			<insurance_discount>0</insurance_discount>
-			<tradein_discount>150000</tradein_discount>
-			<max_discount>300000</max_discount>
+			<tradein_discount>200000</tradein_discount>
+			<max_discount>350000</max_discount>
 			<currency>RUR</currency>
 			<vin>LFMJBFBF8T3017132</vin>
 			<phone>83532793702</phone>
@@ -604,8 +604,8 @@ B НAЛИЧИИ С ПОЛНЫM ПАKETOM ДОКУМEHТОВ !!!
 			<price>4450000</price>
 			<credit_discount>150000</credit_discount>
 			<insurance_discount>0</insurance_discount>
-			<tradein_discount>150000</tradein_discount>
-			<max_discount>300000</max_discount>
+			<tradein_discount>200000</tradein_discount>
+			<max_discount>350000</max_discount>
 			<currency>RUR</currency>
 			<vin>LFMJBFBF7T3018708</vin>
 			<phone>83532793702</phone>
